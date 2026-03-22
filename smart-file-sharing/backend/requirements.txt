@@ -1,0 +1,10 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+pydantic==2.7.1
+spacy==3.7.4
+numpy==1.26.4
+# Optional: tensorflow>=2.16.0
+# pymongo==4.7.1          # real MongoDB
+# neo4j==5.20.0           # real Neo4j
+# boto3==1.34.100         # real AWS S3
